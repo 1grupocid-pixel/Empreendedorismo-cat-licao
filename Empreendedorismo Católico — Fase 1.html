@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="pt-MZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Empreendedorismo Católico — Arquidiocese de Maputo</title>
+<meta name="description" content="Mercado digital de empreendedores católicos da Arquidiocese de Maputo.">
+<meta name="theme-color" content="#0B2A4A">
+<style>
+:root{--azul:#0B2A4A;--azul2:#14406E;--ouro:#C9A227;--ouro2:#E3C867;--claro:#F6F3EA;--texto:#1B2733;--cinza:#5B6773;--borda:#E2DDCE}
+*{box-sizing:border-box;margin:0}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--texto);background:#fff;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1100px;margin:0 auto;padding:0 18px}
+header{background:var(--azul);color:#fff;position:sticky;top:0;z-index:10}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0}
+.marca{display:flex;align-items:center;gap:10px;font-weight:700;line-height:1.1;font-size:15px}
+.marca small{display:block;color:var(--ouro2);font-weight:500;font-size:11px;letter-spacing:.06em}
+nav{display:flex;gap:18px;font-size:14px}
+nav a:hover{color:var(--ouro2)}
+#mb{display:none;background:none;border:1px solid var(--ouro);color:var(--ouro2);border-radius:8px;padding:6px 10px;font-size:18px}
+.btn{display:inline-block;padding:12px 22px;border-radius:999px;font-weight:600;font-size:15px;border:2px solid var(--ouro);cursor:pointer}
+.btn.p{background:var(--ouro);color:var(--azul)}
+.btn.s{color:#fff}
+.btn.s:hover,.btn.p:hover{filter:brightness(1.1)}
+.btn[aria-disabled=true]{opacity:.5;pointer-events:none}
+.hero{background:linear-gradient(135deg,var(--azul),var(--azul2));color:#fff;padding:64px 0 72px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;right:-90px;top:-90px;width:340px;height:340px;border:44px solid rgba(201,162,39,.14);border-radius:50%}
+.hero h1{font-size:clamp(28px,6vw,46px);line-height:1.15;max-width:640px}
+.hero p{max-width:560px;margin:16px 0 26px;color:#dbe4ef;font-size:17px}
+.hero .lema{color:var(--ouro2);font-style:italic;margin:0 0 10px;font-size:15px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+section{padding:54px 0}
+section.alt{background:var(--claro)}
+h2{color:var(--azul);font-size:26px;margin-bottom:6px}
+h2:after{content:"";display:block;width:48px;height:3px;background:var(--ouro);margin:8px 0 22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
+.card{background:#fff;border:1px solid var(--borda);border-radius:14px;padding:18px}
+.card h3{color:var(--azul);font-size:16px;margin-bottom:4px}
+.card p{color:var(--cinza);font-size:14px}
+.ic{font-size:26px;margin-bottom:6px}
+.vazio{border:2px dashed var(--borda);border-radius:14px;padding:28px;text-align:center;color:var(--cinza);background:#fff}
+.vazio b{display:block;color:var(--azul);margin-bottom:4px}
+.dois{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+form{display:grid;gap:10px}
+input,textarea{font:inherit;padding:11px 12px;border:1px solid var(--borda);border-radius:10px;width:100%}
+textarea{min-height:90px}
+label{font-size:13px;color:var(--cinza)}
+.aviso{font-size:12.5px;color:var(--cinza);margin-top:10px}
+.ins{background:var(--azul);color:#fff;text-align:center;border-radius:18px;padding:38px 20px}
+.ins h2{color:#fff}.ins h2:after{margin:8px auto 18px}
+footer{background:#071C33;color:#b9c6d6;padding:34px 0 20px;font-size:14px}
+footer .grid{margin-bottom:18px}
+footer h4{color:var(--ouro2);margin-bottom:6px}
+footer small{display:block;border-top:1px solid #1d3552;padding-top:14px;font-size:12px}
+@media(max-width:760px){nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--azul);flex-direction:column;padding:14px 18px;gap:12px;border-top:1px solid #1d3552}nav.on{display:flex}#mb{display:block}.dois{grid-template-columns:1fr}.hero{padding:44px 0 52px}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="wrap bar">
+ <a class="marca" href="#inicio" aria-label="Empreendedorismo Católico">
+  <svg width="44" height="44" viewBox="0 0 64 64" aria-hidden="true">
+   <circle cx="32" cy="32" r="29" fill="#0B2A4A" stroke="#C9A227" stroke-width="3"/>
+   <path d="M12 42a22 22 0 0 1 40 0" fill="none" stroke="#E3C867" stroke-width="2.5" stroke-linecap="round"/>
+   <rect x="19" y="37" width="7" height="12" rx="1.5" fill="#C9A227"/>
+   <rect x="28.5" y="30" width="7" height="19" rx="1.5" fill="#C9A227"/>
+   <rect x="38" y="23" width="7" height="26" rx="1.5" fill="#C9A227"/>
+   <path d="M32 9v11M27.5 13.5h9" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/>
+  </svg>
+  <span>EMPREENDEDORISMO CATÓLICO<small>ARQUIDIOCESE DE MAPUTO</small></span>
+ </a>
+ <button id="mb" aria-label="Abrir menu" aria-expanded="false">☰</button>
+ <nav id="menu">
+  <a href="#mercado">Mercado</a>
+  <a href="#empreendedores">Empreendedores</a>
+  <a href="#feiras">Feiras</a>
+  <a href="#sobre">Sobre nós</a>
+  <a href="#contactos">Contactos</a>
+ </nav>
+</div>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+ <div class="wrap">
+  <p class="lema">Unidos pela fé, fortalecidos pelo trabalho, crescemos juntos.</p>
+  <h1>O mercado dos empreendedores católicos da Arquidiocese de Maputo</h1>
+  <p>Encontre produtos e serviços, conheça os negócios da nossa comunidade e fale directamente com os vendedores pelo WhatsApp.</p>
+  <div class="cta">
+   <a class="btn p" href="#mercado">Explorar Mercado</a>
+   <a class="btn s" href="#aderir">Tornar-me Associado</a>
+  </div>
+ </div>
+</section>
+
+<section id="mercado">
+ <div class="wrap">
+  <h2>Categorias comerciais</h2>
+  <div class="grid" id="categorias"></div>
+ </div>
+</section>
+
+<section class="alt">
+ <div class="wrap">
+  <h2>Produtos em destaque</h2>
+  <div id="produtos" class="grid"></div>
+ </div>
+</section>
+
+<section id="empreendedores">
+ <div class="wrap">
+  <h2>Empreendedores em destaque</h2>
+  <div id="emp" class="grid"></div>
+ </div>
+</section>
+
+<section class="alt" id="feiras">
+ <div class="wrap">
+  <h2>Próxima feira comercial</h2>
+  <div id="feira"></div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <h2>Benefícios de fazer parte</h2>
+  <div class="grid">
+   <div class="card"><div class="ic">🛒</div><h3>Montra permanente</h3><p>O seu negócio visível todos os dias, não só nas feiras.</p></div>
+   <div class="card"><div class="ic">💬</div><h3>Contacto directo</h3><p>Clientes falam consigo pelo WhatsApp, sem intermediários.</p></div>
+   <div class="card"><div class="ic">🤝</div><h3>Parcerias</h3><p>Rede de empreendedores para negócios e cooperação.</p></div>
+   <div class="card"><div class="ic">📚</div><h3>Formação</h3><p>Oportunidades de capacitação para crescer.</p></div>
+   <div class="card"><div class="ic">📅</div><h3>Feira mensal</h3><p>Espaço para expor e vender presencialmente.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="alt" id="sobre">
+ <div class="wrap dois">
+  <div>
+   <h2>Sobre nós</h2>
+   <p>O Empreendedorismo Católico é uma iniciativa de associação autónoma de empreendedores católicos, com âmbito na Arquidiocese de Maputo. Pretende organizar e ligar comerciantes, produtores, fabricantes, prestadores de serviços e jovens e mulheres empreendedoras.</p>
+   <p class="aviso">O estatuto jurídico da associação e o reconhecimento institucional serão indicados aqui depois da respectiva confirmação.</p>
+  </div>
+  <div class="card"><h3>Missão, visão e valores</h3><p>Texto a validar e fornecer pela associação. Este espaço é editável e não contém informação inventada.</p></div>
+ </div>
+</section>
+
+<section id="aderir">
+ <div class="wrap">
+  <div class="ins">
+   <h2>Faça parte da associação</h2>
+   <p style="margin-bottom:20px;color:#dbe4ef">A inscrição é analisada pela associação antes da publicação do seu perfil. O valor da taxa única de inscrição será divulgado pela associação.</p>
+   <a class="btn p" id="wa-aderir" href="#contactos">Pedir informações de adesão</a>
+  </div>
+ </div>
+</section>
+
+<section id="contactos">
+ <div class="wrap dois">
+  <div>
+   <h2>Contactos</h2>
+   <p id="c-wa">WhatsApp: <i>por configurar</i></p>
+   <p id="c-em">E-mail: <i>por configurar</i></p>
+   <p>Sede provisória: Maputo.</p>
+   <p class="aviso">Os contactos institucionais são definidos no ficheiro <code>config.js</code> (secção CONFIG abaixo), sem alterar o código do site.</p>
+  </div>
+  <form id="fc" novalidate>
+   <label for="n">Nome</label><input id="n" required maxlength="80">
+   <label for="m">Mensagem</label><textarea id="m" required maxlength="500"></textarea>
+   <button class="btn p" type="submit">Enviar por WhatsApp</button>
+   <p class="aviso" id="fmsg"></p>
+  </form>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="grid">
+   <div><h4>Empreendedorismo Católico</h4>Unidos pela fé, fortalecidos pelo trabalho, crescemos juntos.</div>
+   <div><h4>Navegação</h4><a href="#mercado">Mercado</a><br><a href="#empreendedores">Empreendedores</a><br><a href="#feiras">Feiras</a></div>
+   <div><h4>Parceiro tecnológico</h4>HERYTA SOLUTIONS (proposto, sujeito a acordo formal)</div>
+  </div>
+  <small>© <span id="ano"></span> Empreendedorismo Católico · Arquidiocese de Maputo</small>
+ </div>
+</footer>
+
+<script>
+/* CONFIG — preencher apenas com dados confirmados pela associação.
+   Vazio = o site mostra "por configurar" e não inventa nada. */
+const CONFIG={
+ whatsapp:"",            // formato internacional, só dígitos. Ex.: 2588XXXXXXXX
+ email:"",
+ mensagemWhatsApp:"Olá! Encontrei a plataforma Empreendedorismo Católico e gostaria de obter mais informações.",
+ proximaFeira:null       // {titulo:"", data:"", local:"", descricao:""}
+};
+/* Dados de exemplo da estrutura: vazios até haver API (Fase 2). */
+const DADOS={produtos:[],empreendedores:[]};
+const CATEGORIAS=[["🌾","Agricultura"],["🏭","Fabrico e artesanato"],["🛍️","Comércio"],["🧰","Serviços"],["🍲","Alimentação"],["👗","Moda e vestuário"],["💻","Tecnologia"],["🎓","Educação e formação"]];
+
+const $=s=>document.querySelector(s);
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const wa=txt=>CONFIG.whatsapp?`https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(txt)}`:null;
+
+$("#categorias").innerHTML=CATEGORIAS.map(([i,n])=>`<div class="card"><div class="ic">${i}</div><h3>${n}</h3></div>`).join("");
+
+const vazio=(t,d)=>`<div class="vazio" style="grid-column:1/-1"><b>${t}</b>${d}</div>`;
+$("#produtos").innerHTML=DADOS.produtos.length?DADOS.produtos.map(p=>`<div class="card"><h3>${esc(p.nome)}</h3><p>${esc(p.preco)} MT · ${esc(p.vendedor)}</p></div>`).join(""):vazio("Ainda sem produtos publicados","Os produtos aparecerão aqui depois de aprovados pela associação.");
+$("#emp").innerHTML=DADOS.empreendedores.length?DADOS.empreendedores.map(e=>`<div class="card"><h3>${esc(e.nome)}</h3><p>${esc(e.categoria)}</p></div>`).join(""):vazio("Ainda sem empreendedores publicados","Os perfis aparecerão aqui depois da aprovação das inscrições.");
+const f=CONFIG.proximaFeira;
+$("#feira").innerHTML=f?`<div class="card"><h3>${esc(f.titulo)}</h3><p>${esc(f.data)} · ${esc(f.local)}</p><p>${esc(f.descricao||"")}</p></div>`:vazio("Data e local por anunciar","A associação divulgará aqui a próxima feira mensal.");
+
+const link=wa(CONFIG.mensagemWhatsApp);
+if(link){$("#wa-aderir").href=link;$("#c-wa").innerHTML=`WhatsApp: <a href="${link}" style="color:var(--azul2);font-weight:600">Falar connosco</a>`}
+if(CONFIG.email)$("#c-em").innerHTML=`E-mail: <a href="mailto:${esc(CONFIG.email)}" style="color:var(--azul2)">${esc(CONFIG.email)}</a>`;
+
+$("#fc").addEventListener("submit",e=>{
+ e.preventDefault();
+ const n=$("#n").value.trim(),m=$("#m").value.trim(),o=$("#fmsg");
+ if(n.length<2||m.length<5){o.textContent="Preencha o nome e a mensagem.";return}
+ const u=wa(`Olá! Sou ${n}. ${m}`);
+ if(!u){o.textContent="O WhatsApp institucional ainda não foi configurado.";return}
+ window.open(u,"_blank","noopener");
+});
+$("#mb").onclick=()=>{const o=$("#menu").classList.toggle("on");$("#mb").setAttribute("aria-expanded",o)};
+$("#menu").onclick=()=>$("#menu").classList.remove("on");
+$("#ano").textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
